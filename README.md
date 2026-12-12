@@ -1,34 +1,41 @@
-# 🎙️ Milo Voice Engine Pro - Cyberpunk Audio Studio
+# Milo Voice Engine Pro - Cyberpunk Audio Studio
+Text to Speech pake teknologi TTS dari Gemini. Bikin suara AI yang jernih, kayak manusia beneran, langsung dari HP!
+Dibuat oleh Admin Milo - dari HP 【entity-Oppo¦canonical_name=Oppo】 A18, tanpa laptop!
 
-> Text to Speech yang menggunakan teknologi TTS dari Gemini.
-> Bikin suara AI yang jernih, kayak manusia beneran, langsung dari HP / Browser lo!
+## Fitur
+- 29 Suara Resmi Gemini: Charon, Puck, Kore, Zephyr, dan masih banyak lagi!
+- Model TTS: gemini-3.8-flash-tts, gemini-2.5-flash-tts, gemini-2.5-pro-tts, bisa Fetch dari Google!
+- Mode Single & Multi Speaker: Single buat narasi, Multi buat dialog Speaker1 / Speaker2!
+- Ekspresi: + Bisik, + Ceria, + Ngebass, + Tertawa!
+- Bitrate Studio: 24 kHz, 44.1 kHz, 48 kHz, Mono / Stereo!
+- Output WAV: Putar Preview, Download WAV Studio, Kirim Ke WA!
+- Desain Cyberpunk: Ungu + Pink, neon, glassmorphism!
 
-![HTML](https://img.shields.io/badge/HTML-5-orange)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
-![Tailwind](https://img.shields.io/badge/Tailwind-CSS-blue)
-![Gemini](https://img.shields.io/badge/Powered_by-Gemini_AI-purple)
-![License](https://img.shields.io/badge/License-MIT-green)
+## Cara Pakai
+1. Buka file milo_voice_engine_pro.html di Chrome HP / laptop!
+2. Masukkan Gemini API Key: Klik badge NO KEY, dapetin gratis di https://aistudio.google.com/apikey, paste, klik Simpan Key!
+3. Pilih Model & Suara: Klik Model TTS, pilih model, pilih suara di Kartu Suara!
+4. Ketik Naskah & Generate: Ketik naskah bebas, klik GENERATE AUDIO WAV CRYSTAL CLEAR!
+5. Download / Kirim: Klik Putar Preview, Download WAV Studio, atau Kirim Ke WA!
 
-Dibuat oleh **Admin Milo** - dari yang awalnya cuman iseng ngoprek AI di HP, sekarang jadi aplikasi TTS beneran!
+## Contoh Naskah
+Speaker1: (Tanya penasaran) Eh bro, kenapa ML-nya dihapus sih?
+Speaker2: (Jawab santai) Adalah pokoknya!
 
----
+## Penting
+- Butuh Internet, soalnya panggil API Gemini!
+- Butuh API Key, gratis, jangan dibagiin!
+- Jangan upload API Key ke GitHub!
+- Jangan dipake buat nipu / hoax! Pake buat konten positif!
 
-## ✨ Fitur Utama
+## Teknologi
+HTML + CSS + JavaScript, Tailwind CSS, Font Awesome, Gemini API, Web Audio API!
 
-### 🎤 29 Suara Resmi Gemini
-- **Cowok:** Charon (Ngebass / Berat), Puck (Santai / Enerjik), Fenrir (Berwibawa), Orus (Narator), dan masih banyak lagi!
-- **Cewek:** 【entity-Kore¦canonical_name=Kore】 (Halus / Jernih), Zephyr (Enerjik / Ceria), Aoede (Narator Santai), Leda (Resmi / Formal), dan masih banyak lagi!
-- Bisa di-filter: **Semua / Cowok / Cewek**
-- Bisa di-search: Ketik nama, tag, atau deskripsi!
+## File
+- milo_voice_engine_pro.html = Aplikasi utama, 1 file, langsung jalan!
+- LICENSE = MIT License
+- README.md = Yang lagi lo baca ini!
 
-### 🧠 6+ Model TTS Gemini
-- `gemini-3.8-flash-tts` - Flagship kreatif, fidelity maksimal
-- `gemini-3.8-flash-lite-tts` - Cepat & hemat
-- `gemini-2.5-flash-tts` - Stabil dan teruji
-- `gemini-2.5-pro-tts` - Kontrol mendalam buat podcast
-- Bisa **Fetch Model dari Google** langsung dari aplikasi!
-- Bisa **Input Manual** model sendiri!
-
-### 👥 Mode Single & Multi Speaker
-- **Single:** Satu suara, buat narasi, buat cerita, buat konten TikTok!
-- **Multi:** Dua suara, buat dialog!
+## Credit
+Dibuat oleh Admin Milo. Kalo suka, kasih STAR di pojok kanan atas repo ini! Kalo ada bug, bikin Issue aja!
+Alhamdulillah, udah bisa bikin repo sendiri!
