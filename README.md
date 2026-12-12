@@ -1,6 +1,6 @@
 # Milo Voice Engine Pro - Cyberpunk Audio Studio
 Text to Speech pake teknologi TTS dari Gemini. Bikin suara AI yang jernih, kayak manusia beneran, langsung dari HP!
-Dibuat oleh Admin Milo - dari HP 【entity-Oppo¦canonical_name=Oppo】 A18, tanpa laptop!
+Dibuat oleh Admin Milo!
 
 ## Fitur
 - 29 Suara Resmi Gemini: Charon, Puck, Kore, Zephyr, dan masih banyak lagi!
